@@ -7,7 +7,7 @@ public class conditions {
         int age = sc.nextInt();
 
         if(age>=18){
-            System.out.println("You are eligible for voting.");
+            System.out.println("You are eligible for nothing.");
         }else{
             System.out.println("You are not eligible for voting.");
         }
